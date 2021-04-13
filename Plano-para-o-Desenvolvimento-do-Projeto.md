@@ -46,7 +46,7 @@ Com o software já alimentado e testado por usuários, é feito o lançamento pr
 
 Juntamente ao lançamento, é necessário um esforço de marketing para promover o software para trazer novos usuários.
 
-## Tempo estimado para cada etapa:
+# Tempo estimado para cada etapa:
 
 * Levantamento e especificação de requisitos - 5 dias
 * Estimativa do esforço/custo necessário - 1 dia
