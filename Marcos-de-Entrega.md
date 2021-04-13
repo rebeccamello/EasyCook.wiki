@@ -34,6 +34,6 @@
 
 ***
 
-* Marco 6 - feito concomitantemente com os outros marcos * 60 dias
+* Marco 6 - feito concomitantemente com os outros marcos - 60 dias
     * RNF17 Sistema deve apresentar interfaces responsivas
     * RNF18 Dados dos usuários devem ser protegidos com segurança
