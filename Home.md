@@ -22,4 +22,4 @@ Com ele, o usuário poderá colocar os ingredientes e equipamentos a sua disposi
 Os usuários poderão salvar como favoritas, avaliar e comentar, e até enviar suas próprias receitas.
 <br>
 
-Um protótipo de tela da página de uma receita pode ser visualizado em Protótipos de Tela
+Um protótipo de tela da página de uma receita pode ser visualizado em Protótipos de Tela.
