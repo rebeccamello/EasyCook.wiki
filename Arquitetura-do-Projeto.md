@@ -1,0 +1,1 @@
+Escolhemos utilizar a arquitetura do tipo MVC para o projeto. 
