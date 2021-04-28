@@ -9,6 +9,7 @@
 * [Protótipos de Tela](https://github.com/rebeccamello/EasyCook/wiki/Prot%C3%B3tipos-de-Tela)
 * [Regras de Negócio](https://github.com/rebeccamello/EasyCook/wiki/Regras-de-Neg%C3%B3cio)
 * [Arquitetura do Projeto](https://github.com/rebeccamello/EasyCook/wiki/Arquitetura-do-Projeto)
+* [Projeto de Banco de Dados](https://github.com/rebeccamello/EasyCook/wiki/Projeto-de-Banco-de-Dados)
 
 **Marcos**
 
