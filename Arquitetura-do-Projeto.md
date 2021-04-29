@@ -1,6 +1,6 @@
 Escolhemos utilizar a arquitetura do tipo MVC para o projeto. 
 
-Vamos ter Models para receitas e para os usuários (chefes).
+Vamos ter Models para receitas, para comentários, e para os usuários (chefes).
 
 Vamos ter Views para as páginas: 
 * Cadastro;
