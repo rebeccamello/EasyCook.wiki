@@ -19,7 +19,7 @@ Nesse marco serão criadas as funções básica iniciais do site: criar um perfi
 
 ## Diagrama de Classe
 
-![](https://i.imgur.com/DykR4KK.png)
+![](https://i.imgur.com/edRZd8i.png)
 
 -----------------
 
