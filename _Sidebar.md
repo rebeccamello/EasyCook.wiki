@@ -12,6 +12,7 @@
 * [Projeto de Banco de Dados](https://github.com/rebeccamello/EasyCook/wiki/Projeto-de-Banco-de-Dados)
 * [Plano de Testes](https://github.com/rebeccamello/EasyCook/wiki/Plano-de-Testes)
 * [Casos de Teste Unitário | Classe Administrador](https://github.com/rebeccamello/EasyCook/wiki/Caso-de-Teste-Unit%C3%A1rio-%7C-Classe-Administrador)
+* [Caso de Teste do Sistema](https://github.com/rebeccamello/EasyCook/wiki/Caso-de-Teste-do-Sistema)
 
 **Marcos**
 
