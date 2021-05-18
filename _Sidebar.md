@@ -13,7 +13,7 @@
 * [Plano de Testes](https://github.com/rebeccamello/EasyCook/wiki/Plano-de-Testes)
 * [Caso de Teste Unitário | Classe Administrador](https://github.com/rebeccamello/EasyCook/wiki/Caso-de-Teste-Unit%C3%A1rio-%7C-Classe-Administrador)
 * [Caso de Teste do Sistema](https://github.com/rebeccamello/EasyCook/wiki/Caso-de-Teste-do-Sistema)
-* [Implantação do software](https://github.com/rebeccamello/EasyCook/wiki/Implanta%C3%A7%C3%A3o-do-Software)
+* [Implantação do Software](https://github.com/rebeccamello/EasyCook/wiki/Implanta%C3%A7%C3%A3o-do-Software)
 
 **Marcos**
 
