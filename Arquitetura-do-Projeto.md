@@ -1,13 +1,16 @@
-Escolhemos utilizar a arquitetura do tipo MVC para o projeto. 
+![](https://i.imgur.com/vZVE39v.png)
 
-Vamos ter Models para receitas, para comentários, e para os usuários (chefes).
+Em static ficarão armazenadas todas as imagens utilizadas no website assim como as imagens de perfil dos usuários.
 
-Vamos ter Views para as páginas: 
+Em templates ficarão todos os arquivos html referentes a cada página. Serão eles:
 * Cadastro;
+* Home;
 * Login;
-* Busca;
+* Resultados de Busca;
 * Perfil;
+* Editar Perfil;
+* Mudar senha;
 * Receita;
 * Submissão de receita
 
-Além disso, teremos os Controllers referentes a cada uma dessas views.
+Além disso, existirão outros arquivos que conectam o frontend com o backend, como por exemplo o arquivo _auth.py_ que controla as páginas de login e cadastro.
